@@ -23,7 +23,8 @@ Name: Hamza
 - [-] Pull requests
 - [-] Merge conflict resolution
 # Internship-Repo
->>>>>>> aff79fa575863d9eddb77c19f8a0534a9c783ee3
+
+
 ## Git Branching Practice
 
 This section was added using a feature branch.
