@@ -27,6 +27,7 @@ Name: Hamza
 
 ## Git Branching Practice
 
+
 This section was added using a feature branch.
 
 ### Commands Practiced
