@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flutter Internship - Week 1
 
 ## Intern
@@ -19,3 +20,6 @@ Name: Hamza
 - [ ] Branching
 - [ ] Pull requests
 - [ ] Merge conflict resolution
+=======
+# Internship-Repo
+>>>>>>> aff79fa575863d9eddb77c19f8a0534a9c783ee3
