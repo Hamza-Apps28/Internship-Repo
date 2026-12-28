@@ -11,7 +11,7 @@ Name: Hamza
 - Pull Requests
 - Merge Conflicts
 - Code Review
-
+ 
 ## Progress
 - [x] Git installation
 - [x] Git configuration
